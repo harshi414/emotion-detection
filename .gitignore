@@ -1,0 +1,15 @@
+# Ignore model files
+models/*.pth
+
+# Ignore database
+*.db
+
+# Ignore uploads
+static/uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
